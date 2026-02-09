@@ -1,0 +1,1 @@
+A variation of a GPT model is any model that keeps GPT’s core idea—a decoder-only Transformer trained to predict the next token—but changes aspects such as the data, size, architecture details, training setup, or generation strategy.
